@@ -1,0 +1,40 @@
+.status-page {
+  max-width: 700px;
+  margin: 60px auto;
+  padding: 24px;
+  font-family: Arial, sans-serif;
+}
+
+.status-page h1 {
+  font-size: 48px;
+  margin-bottom: 10px;
+}
+
+.status-page h2 {
+  margin-top: 40px;
+}
+
+.status-card {
+  border: 1px solid #444;
+  border-radius: 10px;
+  padding: 20px;
+  margin-bottom: 16px;
+}
+
+.status-card h3 {
+  margin: 0;
+}
+
+.connected {
+  color: #22c55e;
+}
+
+.disconnected {
+  color: #ef4444;
+}
+
+footer {
+  margin-top: 30px;
+  font-size: 13px;
+  opacity: 0.6;
+}
