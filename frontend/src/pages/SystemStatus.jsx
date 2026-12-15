@@ -1,4 +1,5 @@
 import { useEffect, useState } from 'react'
+import { Link } from 'react-router-dom'
 import {
   checkBackendHealth,
   checkDatabaseHealth,
@@ -53,7 +54,13 @@ function SystemStatus() {
         </strong>
       </div>
 
-      <footer>Schemly Development Build v0.1.0</footer>
+      <div className="status-navigation">
+  <Link to="/" className="status-back-link">
+    ← Back to homepage
+  </Link>
+</div>
+
+<footer>Schemly Development Build v0.1.0</footer>
     </main>
   )
 }

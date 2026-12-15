@@ -5,6 +5,7 @@ import {
 } from 'react-router-dom'
 
 import LandingPage from './pages/LandingPage'
+import LoginPage from './pages/LoginPage'
 import SystemStatus from './pages/SystemStatus'
 
 function App() {
@@ -12,6 +13,8 @@ function App() {
     <BrowserRouter>
       <Routes>
         <Route path="/" element={<LandingPage />} />
+
+        <Route path="/login" element={<LoginPage />} />
 
         {import.meta.env.DEV && (
           <Route

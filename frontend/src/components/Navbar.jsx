@@ -10,18 +10,24 @@ function Navbar() {
 
         <div className="nav-links">
           <Link
-  to="/"
-  onClick={() => window.scrollTo({ top: 0, behavior: 'smooth' })}
->
-  Home
-</Link>
+            to="/"
+            onClick={() =>
+              window.scrollTo({
+                top: 0,
+                behavior: 'smooth',
+              })
+            }
+          >
+            Home
+          </Link>
+
           <a href="/#features">Features</a>
           <a href="/#about">About</a>
         </div>
 
-        <span className="nav-login">
-          Login — Coming Soon
-        </span>
+        <Link to="/login" className="nav-login">
+          Login
+        </Link>
       </nav>
     </header>
   )
