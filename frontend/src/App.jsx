@@ -9,6 +9,7 @@ import LandingPage from './pages/LandingPage'
 import LoginPage from './pages/LoginPage'
 import AccountActivationPage from './pages/AccountActivationPage'
 import MoodBoardPage from './pages/MoodBoardPage'
+import RoadmapPage from './pages/RoadmapPage'
 import SystemStatus from './pages/SystemStatus'
 
 function App() {
@@ -34,6 +35,11 @@ function App() {
             <Route
               path="/mood-board"
               element={<MoodBoardPage />}
+            />
+
+            <Route
+              path="/roadmap"
+              element={<RoadmapPage />}
             />
           </>
         )}
