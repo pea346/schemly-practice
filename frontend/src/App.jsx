@@ -8,6 +8,7 @@ import {
 import LandingPage from './pages/LandingPage'
 import LoginPage from './pages/LoginPage'
 import AccountActivationPage from './pages/AccountActivationPage'
+import MoodBoardPage from './pages/MoodBoardPage'
 import SystemStatus from './pages/SystemStatus'
 
 function App() {
@@ -24,10 +25,17 @@ function App() {
         />
 
         {import.meta.env.DEV && (
-          <Route
-            path="/system-status"
-            element={<SystemStatus />}
-          />
+          <>
+            <Route
+              path="/system-status"
+              element={<SystemStatus />}
+            />
+
+            <Route
+              path="/mood-board"
+              element={<MoodBoardPage />}
+            />
+          </>
         )}
 
         <Route
