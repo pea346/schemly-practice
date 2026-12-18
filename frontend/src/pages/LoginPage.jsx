@@ -83,9 +83,11 @@ function LoginPage() {
           </form>
 
           <p className="login-signup">
-            Don't have an account?
-            <span> Sign up — Coming soon</span>
-          </p>
+  Received an account invitation?{' '}
+  <Link to="/activate-account">
+    Activate account
+  </Link>
+</p>
 
           <p className="login-notice">
             Development preview. Use test credentials only.

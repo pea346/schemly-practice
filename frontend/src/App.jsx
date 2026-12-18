@@ -1,3 +1,4 @@
+
 import {
   BrowserRouter,
   Routes,
@@ -6,6 +7,7 @@ import {
 
 import LandingPage from './pages/LandingPage'
 import LoginPage from './pages/LoginPage'
+import AccountActivationPage from './pages/AccountActivationPage'
 import SystemStatus from './pages/SystemStatus'
 
 function App() {
@@ -15,6 +17,11 @@ function App() {
         <Route path="/" element={<LandingPage />} />
 
         <Route path="/login" element={<LoginPage />} />
+
+        <Route
+          path="/activate-account"
+          element={<AccountActivationPage />}
+        />
 
         {import.meta.env.DEV && (
           <Route
