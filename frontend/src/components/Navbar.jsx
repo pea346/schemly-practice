@@ -1,33 +1,29 @@
-import { Link } from 'react-router-dom'
+
+import Button from './Button'
+import './Navbar.css'
 
 function Navbar() {
   return (
     <header className="site-header">
       <nav className="navbar">
-        <Link to="/" className="brand">
+        <a href="/#home" className="brand">
           Schemly.
-        </Link>
+        </a>
 
         <div className="nav-links">
-          <Link
-            to="/"
-            onClick={() =>
-              window.scrollTo({
-                top: 0,
-                behavior: 'smooth',
-              })
-            }
-          >
-            Home
-          </Link>
 
+          <a href="/#home">Home</a>
           <a href="/#features">Features</a>
           <a href="/#about">About</a>
         </div>
 
-        <Link to="/login" className="nav-login">
+        <Button
+          to="/login"
+          variant="primary"
+          className="nav-login"
+        >
           Login
-        </Link>
+        </Button>
       </nav>
     </header>
   )

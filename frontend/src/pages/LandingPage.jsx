@@ -1,6 +1,9 @@
-import { Link } from 'react-router-dom'
+
 import Navbar from '../components/Navbar'
 import Footer from '../components/Footer'
+import FeatureCard from '../components/FeatureCard'
+import CTASection from '../components/CTASection'
+import Button from '../components/Button'
 import './LandingPage.css'
 
 const features = [
@@ -32,7 +35,7 @@ const features = [
 
 function LandingPage() {
   return (
-    <div className="landing-page">
+    <div id="home" className="landing-page">
       <Navbar />
 
       <main>
@@ -55,15 +58,15 @@ function LandingPage() {
             planning with Schemly.
           </p>
 
-          <div className="hero-actions">
-            <a href="#features" className="primary-button">
+          <CTASection>
+            <Button href="#features" variant="primary">
               Explore Features
-            </a>
+            </Button>
 
-            <a href="#about" className="secondary-button">
+            <Button href="#about" variant="outlined">
               Learn More
-            </a>
-          </div>
+            </Button>
+          </CTASection>
         </section>
 
         <section id="features" className="features-section">
@@ -78,14 +81,12 @@ function LandingPage() {
 
           <div className="features-grid">
             {features.map((feature) => (
-              <article
-                className="feature-card"
+              <FeatureCard
                 key={feature.number}
-              >
-                <span>{feature.number}</span>
-                <h3>{feature.title}</h3>
-                <p>{feature.description}</p>
-              </article>
+                number={feature.number}
+                title={feature.title}
+                description={feature.description}
+              />
             ))}
           </div>
         </section>
@@ -105,12 +106,9 @@ function LandingPage() {
           </p>
 
           {import.meta.env.DEV && (
-            <Link
-              to="/system-status"
-              className="secondary-button"
-            >
+            <Button to="/system-status" variant="outlined">
               Development System Status
-            </Link>
+            </Button>
           )}
         </section>
       </main>

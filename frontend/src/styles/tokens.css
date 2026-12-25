@@ -1,0 +1,40 @@
+:root {
+  /* Core colors */
+  --schemly-background: #111827;
+  --schemly-background-alt: #0f172a;
+  --schemly-surface: #1e293b;
+
+  /* Brand colors */
+  --schemly-primary: #38bdf8;
+  --schemly-primary-hover: #7dd3fc;
+  --schemly-secondary: #334155;
+
+  /* Text colors */
+  --schemly-text: #f8fafc;
+  --schemly-muted: #94a3b8;
+  --schemly-disabled: #64748b;
+
+  /* Borders */
+  --schemly-border: #334155;
+  --schemly-input-border: #475569;
+
+  /* Status colors */
+  --schemly-success: #4ade80;
+  --schemly-warning: #fbbf24;
+  --schemly-error: #fca5a5;
+  --schemly-info: #38bdf8;
+
+  /* Typography */
+  --schemly-font-heading: Arial, Helvetica, sans-serif;
+  --schemly-font-body: 'Segoe UI', Arial, sans-serif;
+
+  /* Border radius */
+  --schemly-radius-sm: 6px;
+  --schemly-radius-md: 8px;
+  --schemly-radius-lg: 12px;
+  --schemly-radius-xl: 16px;
+
+  /* Layout */
+  --schemly-container-width: 1200px;
+  --schemly-transition: 0.2s ease;
+}

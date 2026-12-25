@@ -1,0 +1,79 @@
+.schemly-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+
+  padding: 13px 24px;
+  border: 1px solid transparent;
+  border-radius: var(--schemly-radius-md);
+
+  font-family: inherit;
+  font-size: inherit;
+  font-weight: 600;
+  line-height: inherit;
+  text-align: center;
+  text-decoration: none;
+
+  cursor: pointer;
+  transition:
+    background-color var(--schemly-transition),
+    border-color var(--schemly-transition),
+    color var(--schemly-transition);
+}
+
+/* Primary variant */
+
+.schemly-button.schemly-button--primary {
+  background-color: var(--schemly-primary);
+  color: var(--schemly-background-alt);
+}
+
+.schemly-button--primary:hover:not(:disabled) {
+  background-color: var(--schemly-primary-hover);
+}
+
+/* Secondary variant */
+
+.schemly-button.schemly-button--secondary {
+  background-color: var(--schemly-secondary);
+  color: var(--schemly-text);
+}
+
+.schemly-button--secondary:hover:not(:disabled) {
+  background-color: var(--schemly-input-border);
+}
+
+/* Outlined variant */
+
+.schemly-button.schemly-button--outlined {
+  background-color: transparent;
+  border-color: var(--schemly-input-border);
+  color: var(--schemly-text);
+}
+
+.schemly-button--outlined:hover:not(:disabled) {
+  background-color: var(--schemly-surface);
+}
+
+/* Disabled state */
+
+.schemly-button:disabled {
+  background-color: var(--schemly-surface);
+  border-color: transparent;
+  color: var(--schemly-disabled);
+  cursor: not-allowed;
+}
+
+/* Accessibility */
+
+.schemly-button:focus-visible {
+  outline: 2px solid var(--schemly-primary);
+  outline-offset: 4px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .schemly-button {
+    transition: none;
+  }
+}
