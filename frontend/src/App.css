@@ -33,9 +33,8 @@
   color: #ef4444;
 }
 
-footer {
+.status-page footer {
   margin-top: 30px;
-  font-size: 13px;
   opacity: 0.6;
 }
 

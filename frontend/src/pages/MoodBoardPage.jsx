@@ -1,5 +1,6 @@
-
 import { Link } from 'react-router-dom'
+import Button from '../components/Button'
+import AnalyticalCard from '../components/AnalyticalCard'
 import './MoodBoardPage.css'
 
 const colors = [
@@ -112,21 +113,21 @@ function MoodBoardPage() {
           <p>Standard button styles for future system modules.</p>
 
           <div className="mood-button-grid">
-            <button type="button" className="mood-button mood-primary">
+            <Button variant="primary">
               Primary
-            </button>
+            </Button>
 
-            <button type="button" className="mood-button mood-secondary">
+            <Button variant="secondary">
               Secondary
-            </button>
+            </Button>
 
-            <button type="button" className="mood-button mood-outlined">
+            <Button variant="outlined">
               Outlined
-            </button>
+            </Button>
 
-            <button type="button" className="mood-button" disabled>
+            <Button variant="primary" disabled>
               Disabled
-            </button>
+            </Button>
           </div>
         </section>
 
@@ -160,27 +161,24 @@ function MoodBoardPage() {
           </p>
 
           <div className="mood-analytics-grid">
-            <article className="mood-analytics-card">
-              <span>Target budget</span>
-              <strong>₱3,000,000</strong>
-              <small>Client's proposed budget</small>
-            </article>
+            <AnalyticalCard
+              label="Target budget"
+              value="₱3,000,000"
+              description="Client's proposed budget"
+            />
 
-            <article className="mood-analytics-card">
-              <span>Forecasted cost</span>
-              <strong>₱3,240,000</strong>
-              <small>Illustrative construction forecast</small>
-            </article>
+            <AnalyticalCard
+              label="Forecasted cost"
+              value="₱3,240,000"
+              description="Illustrative construction forecast"
+            />
 
-            <article className="mood-analytics-card">
-              <span>Budget shortfall</span>
-              <strong className="mood-error-text">
-                ₱240,000
-              </strong>
-              <small className="mood-error-text">
-                +8.0% budget variance
-              </small>
-            </article>
+            <AnalyticalCard
+              label="Budget shortfall"
+              value="₱240,000"
+              description="+8.0% budget variance"
+              status="error"
+            />
           </div>
         </section>
 
