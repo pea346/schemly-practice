@@ -100,6 +100,45 @@ const modules = [
   },
 ]
 
+const crudFunctionalities = [
+  {
+    name: 'User Account Management',
+    role: 'Administrator',
+    description:
+      'Manage authorized architect and client accounts through administrator-controlled account provisioning.',
+    operations: [
+      'Create — Register authorized architect and client accounts.',
+      'Read — View account details, assigned roles, and account status.',
+      'Update — Modify authorized account information, roles, and permissions.',
+      'Delete — Deactivate accounts while preserving associated records.',
+    ],
+  },
+  {
+    name: 'Residential Project Management',
+    role: 'Architect',
+    description:
+      'Manage residential construction projects and their associated architectural parameters.',
+    operations: [
+      'Create — Register new residential projects and initial parameters.',
+      'Read — View authorized project records and specifications.',
+      'Update — Modify project information and design parameters.',
+      'Delete — Archive projects while preserving relevant historical records.',
+    ],
+  },
+  {
+    name: 'Historical Construction Data Management',
+    role: 'Administrator',
+    description:
+      'Maintain documented historical construction records for future forecasting and benchmarking.',
+    operations: [
+      'Create — Add validated historical construction records.',
+      'Read — View and retrieve historical project and cost information.',
+      'Update — Correct or update validated historical records.',
+      'Delete — Archive invalid or obsolete records while preserving data integrity.',
+    ],
+  },
+]
+
 const analytics = [
   {
     name: 'Multiple Linear Regression',
@@ -135,7 +174,7 @@ const milestones = [
   {
     name: 'Lecture 1 — Frontend Foundation',
     description:
-      'Development environment, landing page, login interface, account activation, design reference, roadmap, and reusable components.',
+      'Development environment, landing page, login interface, account activation, design reference, roadmap, reusable components, shared design tokens, and proposed CRUD functionalities.',
     status: 'In progress',
     type: 'progress',
   },
@@ -186,6 +225,10 @@ const implemented = [
   'Account activation interface and frontend validation',
   'Internal system status page',
   'Internal mood board page',
+  'Internal system development roadmap',
+  'Reusable frontend components',
+  'Centralized visual design tokens',
+  'Three proposed CRUD functionalities documented',
 ]
 
 function RoadmapPage() {
@@ -390,6 +433,56 @@ function RoadmapPage() {
         </section>
 
         <section className="roadmap-section">
+          <h2>04.1 — Proposed CRUD Functionalities</h2>
+
+          <p>
+            Three proposed record management functionalities
+            for subsequent database and API development.
+          </p>
+
+          <div className="roadmap-crud-grid">
+            {crudFunctionalities.map((functionality, index) => (
+              <article
+                key={functionality.name}
+                className="roadmap-card"
+              >
+                <div className="roadmap-card-header">
+                  <span className="roadmap-label">
+                    CRUD {String(index + 1).padStart(2, '0')}
+                  </span>
+
+                  <span className="roadmap-status planned">
+                    Proposed
+                  </span>
+                </div>
+
+                <h3>{functionality.name}</h3>
+
+                <p>
+                  <strong>Authorized role:</strong> {functionality.role}
+                </p>
+
+                <p>{functionality.description}</p>
+
+                <ul className="roadmap-list">
+                  {functionality.operations.map((operation) => (
+                    <li key={operation}>{operation}</li>
+                  ))}
+                </ul>
+              </article>
+            ))}
+          </div>
+
+          <div className="roadmap-notice">
+            These CRUD functionalities are proposed for future
+            implementation. Database relationships, access
+            permissions, validation rules, and record archival
+            policies will be established during subsequent
+            development phases.
+          </div>
+        </section>
+
+        <section className="roadmap-section">
           <h2>05 — Predictive Analytics Components</h2>
 
           <p>
@@ -561,8 +654,8 @@ function RoadmapPage() {
           <h2>09 — Current Implementation Status</h2>
 
           <p>
-            Established development foundations as of
-            Lecture 1 Phase 4.3.
+            Established development foundations and functionality
+            planning as of Lecture 1 Phase 6.
           </p>
 
           <div className="roadmap-card">
@@ -586,9 +679,10 @@ function RoadmapPage() {
         </section>
 
         <div className="roadmap-disclaimer">
-          This roadmap documents planned system
-          functionalities. Detailed CRUD specifications
-          will be established during Lecture 1 Phase 6.
+          This roadmap documents established development
+          foundations and planned system functionalities.
+          Three proposed CRUD functionalities have been
+          documented for subsequent database and API development.
           Implementation status will be updated as
           development progresses.
         </div>

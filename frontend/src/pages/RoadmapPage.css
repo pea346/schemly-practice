@@ -1,11 +1,11 @@
 
 .roadmap-page {
-  --roadmap-bg: #111827;
-  --roadmap-surface: #1e293b;
-  --roadmap-primary: #38bdf8;
-  --roadmap-text: #f8fafc;
-  --roadmap-muted: #94a3b8;
-  --roadmap-border: #334155;
+  --roadmap-bg: var(--schemly-background);
+  --roadmap-surface: var(--schemly-surface);
+  --roadmap-primary: var(--schemly-primary);
+  --roadmap-text: var(--schemly-text);
+  --roadmap-muted: var(--schemly-muted);
+  --roadmap-border: var(--schemly-border);
 
   min-height: 100vh;
   padding: 40px 24px;
@@ -121,6 +121,13 @@
   color: var(--roadmap-muted);
   font-size: 14px;
   line-height: 1.7;
+}
+
+.roadmap-crud-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 20px;
+  margin-top: 24px;
 }
 
 .roadmap-role-grid,
