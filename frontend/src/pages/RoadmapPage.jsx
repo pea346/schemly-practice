@@ -175,8 +175,8 @@ const milestones = [
     name: 'Lecture 1 — Frontend Foundation',
     description:
       'Development environment, landing page, login interface, account activation, design reference, roadmap, reusable components, shared design tokens, and proposed CRUD functionalities.',
-    status: 'In progress',
-    type: 'progress',
+    status: 'Completed',
+    type: 'completed',
   },
   {
     name: 'Lecture 2 — Database Management',
@@ -229,6 +229,7 @@ const implemented = [
   'Reusable frontend components',
   'Centralized visual design tokens',
   'Three proposed CRUD functionalities documented',
+  'Browser title and default favicon cleanup',
 ]
 
 function RoadmapPage() {
@@ -655,7 +656,7 @@ function RoadmapPage() {
 
           <p>
             Established development foundations and functionality
-            planning as of Lecture 1 Phase 6.
+            planning for Lecture 1 — Frontend Foundation.
           </p>
 
           <div className="roadmap-card">

@@ -195,6 +195,10 @@
   color: var(--roadmap-primary);
 }
 
+.roadmap-status.completed {
+  color: #4ade80;
+}
+
 .roadmap-status.warning {
   color: #fbbf24;
 }
