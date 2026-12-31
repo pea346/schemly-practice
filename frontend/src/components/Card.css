@@ -1,0 +1,8 @@
+.schemly-card {
+  padding: 24px;
+  background-color: var(--schemly-surface);
+  border: 1px solid var(--schemly-border);
+  border-radius: var(--schemly-radius-lg);
+  color: var(--schemly-text);
+  min-width: 0;
+}

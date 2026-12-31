@@ -1,0 +1,25 @@
+.site-footer {
+  border-top: 1px solid var(--schemly-border);
+  padding: 32px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.site-footer h3 {
+  color: var(--schemly-primary);
+  margin: 0;
+}
+
+.site-footer p {
+  color: var(--schemly-muted);
+  font-size: 14px;
+}
+
+@media (max-width: 600px) {
+  .site-footer {
+    padding: 24px 20px;
+  }
+}

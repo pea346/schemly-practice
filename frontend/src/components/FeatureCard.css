@@ -1,0 +1,18 @@
+.schemly-card.feature-card {
+  padding: 28px;
+}
+
+.feature-card span {
+  color: var(--schemly-primary);
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.feature-card h3 {
+  font-size: 20px;
+}
+
+.feature-card p {
+  color: var(--schemly-muted);
+  font-size: 14px;
+}

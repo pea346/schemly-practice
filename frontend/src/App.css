@@ -1,0 +1,66 @@
+.status-page {
+  max-width: 700px;
+  margin: 60px auto;
+  padding: 24px;
+  font-family: Arial, sans-serif;
+}
+
+.status-page h1 {
+  font-size: 48px;
+  margin-bottom: 10px;
+}
+
+.status-page h2 {
+  margin-top: 40px;
+}
+
+.status-card {
+  border: 1px solid #444;
+  border-radius: 10px;
+  padding: 20px;
+  margin-bottom: 16px;
+}
+
+.status-card h3 {
+  margin: 0;
+}
+
+.connected {
+  color: #22c55e;
+}
+
+.disconnected {
+  color: #ef4444;
+}
+
+.status-page footer {
+  margin-top: 30px;
+  opacity: 0.6;
+}
+
+/* System Status Navigation */
+
+.status-navigation {
+  margin-top: 24px;
+  margin-bottom: 24px;
+}
+
+.status-back-link {
+  display: inline-flex;
+  align-items: center;
+  color: #38bdf8;
+  font-size: 14px;
+  font-weight: 500;
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+.status-back-link:hover {
+  color: #7dd3fc;
+  text-decoration: underline;
+}
+
+.status-back-link:focus-visible {
+  outline: 2px solid #38bdf8;
+  outline-offset: 4px;
+}

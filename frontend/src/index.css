@@ -1,0 +1,15 @@
+@import './styles/tokens.css';
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background-color: var(--schemly-background);
+  color: var(--schemly-text);
+}
+
+#root {
+  min-height: 100vh;
+}

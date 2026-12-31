@@ -1,0 +1,38 @@
+.analytical-card {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.analytical-card-label {
+  color: var(--schemly-muted);
+  font-size: 14px;
+}
+
+.analytical-card-value {
+  font-size: clamp(20px, 3vw, 28px);
+  font-variant-numeric: tabular-nums;
+  overflow-wrap: anywhere;
+}
+
+.analytical-card-description {
+  color: var(--schemly-muted);
+  font-size: 12px;
+  line-height: 1.5;
+}
+
+.analytical-card-success {
+  color: var(--schemly-success);
+}
+
+.analytical-card-warning {
+  color: var(--schemly-warning);
+}
+
+.analytical-card-error {
+  color: var(--schemly-error);
+}
+
+.analytical-card-info {
+  color: var(--schemly-info);
+}
